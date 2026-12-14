@@ -1,0 +1,8 @@
+# 사용자 사건 파일과 개인 자료는 절대 커밋하지 않는다
+case/
+*.pdf
+*.xlsx
+*.hwp
+.DS_Store
+__pycache__/
+dist/
